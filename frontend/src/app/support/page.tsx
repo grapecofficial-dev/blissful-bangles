@@ -184,7 +184,7 @@ export default async function SupportPage() {
         <div className="max-w-7xl mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <Reveal className="lg:col-span-5 relative aspect-[4/3] overflow-hidden border border-cocoa/10">
             <Image
-              src="/images/editorial-packaging.jpg"
+              src="/images/editorial-packaging.webp"
               alt="Secure blush pink box packaging protecting delicate glass and stone bangles"
               fill
               sizes="(max-width: 1024px) 100vw, 480px"

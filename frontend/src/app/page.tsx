@@ -18,12 +18,12 @@ import HomeShowcase from '@/components/sections/HomeShowcase';
 import FaqAccordion from '@/components/sections/FaqAccordion';
 
 const INSTAGRAM_GALLERY = [
-  { src: '/images/col-glass.jpg', alt: 'Blush pink and pearl glass bangles stacked delicately' },
-  { src: '/images/col-stone.jpg', alt: 'Rose gold stone-studded bridal kadas' },
-  { src: '/images/col-raindrop.jpg', alt: 'Frosted rain drop shimmer glass bangles' },
-  { src: '/images/col-heart.jpg', alt: 'Minimal rose gold heart hinged bangles' },
-  { src: '/images/col-valaikappu.jpg', alt: 'Customized emerald and rani pink valaikappu bangles' },
-  { src: '/images/editorial-packaging.jpg', alt: 'Blissful Bangles blush pink keepsake box unboxing' },
+  { src: '/images/col-glass.webp', alt: 'Blush pink and pearl glass bangles stacked delicately' },
+  { src: '/images/col-stone.webp', alt: 'Rose gold stone-studded bridal kadas' },
+  { src: '/images/col-raindrop.webp', alt: 'Frosted rain drop shimmer glass bangles' },
+  { src: '/images/col-heart.webp', alt: 'Minimal rose gold heart hinged bangles' },
+  { src: '/images/col-valaikappu.webp', alt: 'Customized emerald and rani pink valaikappu bangles' },
+  { src: '/images/editorial-packaging.webp', alt: 'Blissful Bangles blush pink keepsake box unboxing' },
 ];
 
 export default async function HomePage() {
@@ -60,7 +60,7 @@ export default async function HomePage() {
           {/* Background Campaign Photography (desktop right/left balanced) */}
           <div className="absolute inset-0">
             <Image
-              src="/images/hero-bangles.jpg"
+              src="/images/hero-bangles.webp"
               alt="South Indian woman wearing stacked blush pink, wine, pearl and gold glass bangles from Blissful Bangles"
               fill
               priority
@@ -254,7 +254,7 @@ export default async function HomePage() {
             <Reveal delay={0.1} className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6 items-end">
               <div className="relative aspect-[3/4] overflow-hidden border border-cocoa/10 bg-ivory">
                 <Image
-                  src="/images/col-valaikappu.jpg"
+                  src="/images/col-valaikappu.webp"
                   alt="Traditional emerald green, rani pink, antique gold and pearl customized valaikappu bangles with fresh jasmine"
                   fill
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 380px"
@@ -267,7 +267,7 @@ export default async function HomePage() {
               </div>
               <div className="relative aspect-[3/4] overflow-hidden border border-cocoa/10 bg-ivory sm:mb-8">
                 <Image
-                  src="/images/editorial-bridal-hands.jpg"
+                  src="/images/editorial-bridal-hands.webp"
                   alt="Indian woman's wrists wearing blush pink stone bangles and pearl-edged glass bangles over ivory silk saree"
                   fill
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 380px"
@@ -306,7 +306,7 @@ export default async function HomePage() {
             <Reveal className="lg:col-span-6">
               <div className="relative aspect-[4/3] overflow-hidden border border-cocoa/10 bg-blush-light">
                 <Image
-                  src="/images/editorial-craft.jpg"
+                  src="/images/editorial-craft.webp"
                   alt="Artisan bangle customization table with glass bangles, pearls, rose gold wire and sizing mandrel"
                   fill
                   sizes="(max-width: 1024px) 100vw, 620px"

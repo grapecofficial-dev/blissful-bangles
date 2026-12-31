@@ -99,7 +99,7 @@ export default async function CollectionsPage() {
         <div className="max-w-7xl mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <Reveal className="lg:col-span-6 relative aspect-[4/3] overflow-hidden border border-cocoa/12 bg-ivory">
             <Image
-              src="/images/col-valaikappu.jpg"
+              src="/images/col-valaikappu.webp"
               alt="Custom saree-matched valaikappu bangle stacks with traditional green and rani pink glass"
               fill
               sizes="(max-width: 1024px) 100vw, 600px"
@@ -158,7 +158,7 @@ export default async function CollectionsPage() {
           </Reveal>
           <Reveal delay={0.1} className="lg:col-span-6 relative aspect-[4/3] overflow-hidden border border-cocoa/10 order-1 lg:order-2">
             <Image
-              src="/images/editorial-packaging.jpg"
+              src="/images/editorial-packaging.webp"
               alt="Blissful Bangles blush pink rigid box lined with satin cushion holding delicate bangles"
               fill
               sizes="(max-width: 1024px) 100vw, 600px"

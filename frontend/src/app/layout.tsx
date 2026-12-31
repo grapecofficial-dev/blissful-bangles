@@ -54,6 +54,14 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/',
   },
+  icons: {
+    icon: [
+      { url: '/favicon.ico', sizes: '48x48', type: 'image/x-icon' },
+      { url: '/icon.png', sizes: '192x192', type: 'image/png' },
+    ],
+    apple: [{ url: '/apple-icon.png', sizes: '180x180', type: 'image/png' }],
+    shortcut: ['/favicon.ico'],
+  },
   openGraph: {
     type: 'website',
     locale: 'en_IN',
@@ -64,7 +72,7 @@ export const metadata: Metadata = {
       'Trendy glass, stone, rain drop, heart, anti-tarnish, and customized valaikappu bangles with delivery across India.',
     images: [
       {
-        url: '/images/hero-bangles.jpg',
+        url: '/images/hero-bangles.webp',
         width: 1600,
         height: 900,
         alt: 'Blissful Bangles editorial collection worn with ivory silk saree',
@@ -76,7 +84,7 @@ export const metadata: Metadata = {
     title: `${BRAND.name} — ${BRAND.tagline}`,
     description:
       'Glass, stone, rain drop, heart, anti-tarnish & custom valaikappu bangles delivered across India.',
-    images: ['/images/hero-bangles.jpg'],
+    images: ['/images/hero-bangles.webp'],
   },
   robots: {
     index: true,
@@ -100,8 +108,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     url: BRAND.siteUrl,
     telephone: BRAND.phoneDisplay,
     email: BRAND.email,
-    image: `${BRAND.siteUrl}/images/hero-bangles.jpg`,
-    logo: `${BRAND.siteUrl}/images/blissful-logo.jpg`,
+    image: `${BRAND.siteUrl}/images/hero-bangles.webp`,
+    logo: `${BRAND.siteUrl}/images/blissful-logo.webp`,
     priceRange: '₹149 - ₹1599',
     address: {
       '@type': 'PostalAddress',

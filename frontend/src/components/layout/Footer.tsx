@@ -36,7 +36,7 @@ export default function Footer() {
             <Link href="/" className="inline-flex items-center gap-3.5">
               <span className="w-12 h-12 rounded-full overflow-hidden border border-rose/45 shrink-0">
                 <Image
-                  src="/images/blissful-logo.jpg"
+                  src="/images/blissful-logo.webp"
                   alt="Blissful Bangles logo"
                   width={48}
                   height={48}

@@ -62,7 +62,7 @@ export default function Header() {
         >
           <span className="relative w-11 h-11 rounded-full overflow-hidden border border-rose/40 shrink-0 transition-transform duration-500 group-hover:scale-[1.04]">
             <Image
-              src="/images/blissful-logo.jpg"
+              src="/images/blissful-logo.webp"
               alt="Blissful Bangles Logo"
               width={44}
               height={44}

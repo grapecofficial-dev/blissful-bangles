@@ -14,9 +14,14 @@ export default function manifest(): MetadataRoute.Manifest {
     theme_color: '#b76e79',
     icons: [
       {
-        src: '/images/blissful-logo.jpg',
+        src: '/icon-512.png',
         sizes: '512x512',
-        type: 'image/jpeg',
+        type: 'image/png',
+      },
+      {
+        src: '/images/blissful-logo.webp',
+        sizes: '1024x1024',
+        type: 'image/webp',
       },
     ],
   };

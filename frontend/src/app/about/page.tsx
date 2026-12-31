@@ -19,21 +19,21 @@ const CRAFT_CHAPTERS = [
     title: 'Glass & Rain Drop Bangles',
     eyebrow: 'Everyday Colour & Shimmer',
     body: 'We curate smooth-rimmed soda-lime glass bangles and frosted rain drop finishes chosen for lightweight comfort, rich pigment, and that unmistakable gentle chime during festivals and family gatherings.',
-    image: '/images/col-raindrop.jpg',
+    image: '/images/col-raindrop.webp',
     alt: 'Frosted shimmer rain drop bangles on a blush ceramic dish',
   },
   {
     title: 'Stone, Heart & Anti-Tarnish',
     eyebrow: 'Modern Meets Heirloom',
     body: 'From sparkling zircon bridal kadas to waterproof 316L stainless steel heart cuffs, our modern pieces bridge office wear, college outfits, and grand wedding receptions without inflating prices.',
-    image: '/images/col-antitarnish.jpg',
+    image: '/images/col-antitarnish.webp',
     alt: 'Sleek anti-tarnish rose gold and champagne bangles on travertine stone',
   },
   {
     title: 'Customized Valaikappu Stacks',
     eyebrow: 'Tailored in Krishnagiri',
     body: 'Our heart lies in bespoke valaikappu orders. Send us your saree photograph and we thoughtfully pair traditional green, rani pink, pearl dividers, zari wraps, and ribbon-tied guest return-gift pouches.',
-    image: '/images/col-valaikappu.jpg',
+    image: '/images/col-valaikappu.webp',
     alt: 'Customized emerald, rani pink and gold valaikappu bangle stacks with jasmine buds',
   },
 ];
@@ -127,7 +127,7 @@ export default async function AboutPage() {
           <div className="lg:col-span-6">
             <div className="relative aspect-[4/5] max-w-md mx-auto lg:ml-auto lg:mr-0 overflow-hidden border border-cocoa/12 bg-ivory">
               <Image
-                src="/images/editorial-bridal-hands.jpg"
+                src="/images/editorial-bridal-hands.webp"
                 alt="Graceful Indian woman wearing rose stone and pearl glass bangles from Blissful Bangles"
                 fill
                 priority
@@ -144,7 +144,7 @@ export default async function AboutPage() {
         <div className="max-w-7xl mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <Reveal className="lg:col-span-6 relative aspect-[4/3] overflow-hidden border border-cocoa/10 bg-blush-light">
             <Image
-              src="/images/editorial-craft.jpg"
+              src="/images/editorial-craft.webp"
               alt="Blissful Bangles curation desk with pastel glass bangles, pearls, and sizing mandrel"
               fill
               sizes="(max-width: 1024px) 100vw, 600px"
@@ -281,7 +281,7 @@ export default async function AboutPage() {
             </p>
             <div className="relative aspect-[4/3] overflow-hidden border border-cocoa/10 mt-6">
               <Image
-                src="/images/editorial-packaging.jpg"
+                src="/images/editorial-packaging.webp"
                 alt="Blush keepsake jewelry box with ivory satin cushion protecting rose gold bangles"
                 fill
                 sizes="(max-width: 1024px) 100vw, 480px"
