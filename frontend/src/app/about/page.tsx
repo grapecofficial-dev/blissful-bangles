@@ -312,7 +312,7 @@ export default async function AboutPage() {
                 key={t.id}
                 className="bg-ivory border border-cocoa/10 p-7 space-y-4"
               >
-                <div className="flex gap-1 text-rose" aria-label={`${t.rating} out of 5 stars`}>
+                <div className="flex gap-1 text-gold-dark" aria-label={`${t.rating} out of 5 stars`}>
                   {Array.from({ length: t.rating }).map((_, idx) => (
                     <Star key={idx} className="w-3.5 h-3.5 fill-current" aria-hidden="true" />
                   ))}

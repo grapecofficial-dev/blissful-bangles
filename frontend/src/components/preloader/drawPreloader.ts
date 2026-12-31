@@ -86,14 +86,14 @@ function bangle(c: Ctx, cx: number, cy: number, R: number, angle: number, jewels
   const cos = Math.cos(angle), sin = Math.sin(angle), squash = Math.abs(cos);
   const rx = Math.max(0.5, R * squash);
   const depth = R * 0.11, band = R * 0.11, layers = 5;
-  const metal = metalFill(c, cx, cy, R, angle, ['#ff9cc2', '#b21d4f', '#6e0a2c', '#d63a72', '#ff8fbd', '#8a1038']);
+  const metal = metalFill(c, cx, cy, R, angle, ['#e6ddf5', '#8b72b5', '#423454', '#b8a4d9', '#d5c6ee', '#553d7d']);
 
   for (let i = 0; i <= layers; i++) {
     const x = cx + (i / layers - 0.5) * depth * sin;
     ring(c, x, cy, rx, R, band, metal);
   }
   const front = cx + depth * 0.5 * sin;
-  const gold = metalFill(c, cx, cy, R, angle, ['#fff0bf', '#d4a037', '#f4d47c', '#a8761c']);
+  const gold = metalFill(c, cx, cy, R, angle, ['#f6ead2', '#d4af75', '#e8d0a3', '#9c793e']);
   ring(c, front, cy, rx + band * 0.5 * squash, R + band * 0.5, R * 0.022, gold);
   ring(c, front, cy, Math.max(0.3, rx - band * 0.5 * squash), R - band * 0.5, R * 0.022, gold);
   if (!jewels) return;
@@ -106,8 +106,8 @@ function bangle(c: Ctx, cx: number, cy: number, R: number, angle: number, jewels
     if (i % 2) { // pearl
       dot(c, x, y, R * 0.024 * w, R * 0.024, '#fff6f2');
     } else {     // pink stone in a gold setting
-      dot(c, x, y, R * 0.043 * w, R * 0.043, '#e9bb4e');
-      dot(c, x, y, R * 0.027 * w, R * 0.027, '#ffb3d1');
+      dot(c, x, y, R * 0.043 * w, R * 0.043, '#d4af75');
+      dot(c, x, y, R * 0.027 * w, R * 0.027, '#e6ddf5');
       dot(c, x - R * 0.009, y - R * 0.009, R * 0.008 * w, R * 0.008, '#ffffff');
     }
   }
@@ -118,7 +118,7 @@ function bangle(c: Ctx, cx: number, cy: number, R: number, angle: number, jewels
 /* A slim gold bangle with a beaded pattern, part of the set. */
 function goldBangle(c: Ctx, cx: number, cy: number, R: number, angle: number) {
   const rx = Math.max(0.5, R * Math.abs(Math.cos(angle)));
-  const gold = metalFill(c, cx, cy, R, angle, ['#fff0bf', '#c8901f', '#f6d98a', '#9c6a14', '#efc766']);
+  const gold = metalFill(c, cx, cy, R, angle, ['#f6ead2', '#b89252', '#e8d0a3', '#8f6e36', '#d4af75']);
   ring(c, cx, cy, rx, R, R * 0.04, gold);
   c.setLineDash([0.1, R * 0.07]);
   c.lineCap = 'round';
@@ -142,7 +142,7 @@ function hearts(c: Ctx, cx: number, cy: number, R: number, t: number) {
     c.moveTo(0, s);
     c.bezierCurveTo(-s * 1.7, -s * 0.2, -s * 0.8, -s * 1.4, 0, -s * 0.5);
     c.bezierCurveTo(s * 0.8, -s * 1.4, s * 1.7, -s * 0.2, 0, s);
-    c.fillStyle = i % 2 ? '#ff8fbd' : '#d63a72';
+    c.fillStyle = i % 2 ? '#b8a4d9' : '#d4af75';
     c.fill();
     c.restore();
   });
@@ -184,8 +184,8 @@ export function drawFrame(c: CanvasRenderingContext2D, w: number, h: number, t: 
   c.translate(cx, cy + R + R * 0.08);
   c.scale(1, 0.09);
   const shadow = c.createRadialGradient(0, 0, 0, 0, 0, R * 0.8);
-  shadow.addColorStop(0, `rgba(122,13,49,${0.28 * near})`);
-  shadow.addColorStop(1, 'rgba(122,13,49,0)');
+  shadow.addColorStop(0, `rgba(66,52,84,${0.26 * near})`);
+  shadow.addColorStop(1, 'rgba(66,52,84,0)');
   c.fillStyle = shadow;
   c.fillRect(-R, -R, R * 2, R * 2);
   c.restore();

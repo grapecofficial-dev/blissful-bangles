@@ -70,7 +70,7 @@ export default function ProductQuickView({ product, onClose }: ProductQuickViewP
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 12, scale: 0.98 }}
             transition={{ duration: 0.35, ease: BANGLE_EASE }}
-            className="relative w-full max-w-4xl max-h-[90vh] overflow-y-auto bg-ivory border border-cocoa/14 grid grid-cols-1 md:grid-cols-2 shadow-[0_24px_60px_rgba(73,50,56,0.18)]"
+            className="relative w-full max-w-4xl max-h-[90vh] overflow-y-auto bg-ivory border border-gold/45 grid grid-cols-1 md:grid-cols-2 shadow-[0_24px_60px_rgba(66,52,84,0.2)]"
           >
             <button
               type="button"

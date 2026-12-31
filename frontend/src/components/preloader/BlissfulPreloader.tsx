@@ -105,13 +105,13 @@ export default function BlissfulPreloader({ logoSrc = '/images/blissful-logo-pre
     <div className={phase === 'leaving' ? 'bb-pre bb-leave' : 'bb-pre'} role="status" aria-label="Loading Blissful Bangles">
       <style>{`
         .bb-pre{position:fixed;inset:0;z-index:2147483647;overflow:hidden;
-          background:radial-gradient(ellipse at 50% 38%,#fffafa 0%,#fdf1f0 50%,#ffd3e4 100%);
+          background:radial-gradient(ellipse at 50% 38%,#faf7ff 0%,#e6ddf5 58%,#d5c6ee 100%);
           transition:opacity ${FADE}s ease;animation:bb-failsafe 0s linear 9s forwards}
         .bb-pre canvas{position:absolute;inset:0;width:100%;height:100%;transition:transform ${FADE}s ease}
-        .bb-pre p{position:absolute;left:16px;right:16px;margin:0;text-align:center;color:#8e1440;
+        .bb-pre p{position:absolute;left:16px;right:16px;margin:0;text-align:center;color:#423454;
           font:400 17px/1.4 Georgia,'Times New Roman',serif;letter-spacing:.04em}
         .bb-pre button{position:absolute;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));
-          padding:10px 14px;border:0;background:none;color:#8e1440;font:14px system-ui,sans-serif;cursor:pointer;text-decoration:underline}
+          padding:10px 14px;border:0;background:none;color:#423454;font:14px system-ui,sans-serif;cursor:pointer;text-decoration:underline}
         .bb-leave{opacity:0;pointer-events:none}
         .bb-leave canvas{transform:scale(1.05)}
         @keyframes bb-failsafe{to{visibility:hidden}}

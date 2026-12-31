@@ -1,17 +1,19 @@
 @import "tailwindcss";
 
 @theme inline {
-  /* Blissful Bangles 60-25-10-5 Brand Palette */
-  --color-ivory: #fff8f2;
-  --color-ivory-soft: #fcf3eb;
-  --color-blush: #f5d5d8;
-  --color-blush-light: #fae7e9;
-  --color-blush-deep: #ecc0c5;
-  --color-rose: #b76e79;
-  --color-rose-dark: #944e59;
-  --color-rose-deep: #7a3b45;
-  --color-cocoa: #493238;
-  --color-cocoa-muted: #6e5259;
+  /* Blissful Bangles 50-25-15-5-5 Luxury Lavender & Champagne Gold Palette */
+  --color-ivory: #faf7ff;        /* Lavender White — 50% main background */
+  --color-ivory-soft: #f3effb;   /* Subtle Lavender White band */
+  --color-blush: #e6ddf5;        /* Soft Lavender — 25% cards and sections */
+  --color-blush-light: #efeaf9;  /* Light Soft Lavender */
+  --color-blush-deep: #d5c6ee;   /* Deep Soft Lavender */
+  --color-rose: #b8a4d9;         /* Royal Lavender — 15% highlights and accents */
+  --color-rose-dark: #6d5299;    /* Accessible Royal Lavender for solid buttons & links */
+  --color-rose-deep: #553d7d;    /* Hover state for primary buttons */
+  --color-gold: #d4af75;         /* Champagne Gold — 5% luxury accents and borders */
+  --color-gold-dark: #9c793e;    /* Accessible Champagne Gold for icons/stars */
+  --color-cocoa: #423454;        /* Deep Plum — 5% text and headings */
+  --color-cocoa-muted: #665779;  /* Muted Deep Plum for secondary text */
 
   /* Editorial Jewelry Typography */
   --font-display: var(--font-cormorant), Georgia, 'Times New Roman', serif;
@@ -20,12 +22,13 @@
 
 :root {
   color-scheme: light;
-  --bg-ivory: #fff8f2;
-  --surface-blush: #f5d5d8;
-  --accent-rose: #b76e79;
-  --accent-rose-accessible: #944e59;
-  --ink-cocoa: #493238;
-  --hairline: rgba(73, 50, 56, 0.14);
+  --bg-ivory: #faf7ff;
+  --surface-blush: #e6ddf5;
+  --accent-rose: #b8a4d9;
+  --accent-rose-accessible: #6d5299;
+  --accent-gold: #d4af75;
+  --ink-cocoa: #423454;
+  --hairline: rgba(66, 52, 84, 0.14);
 }
 
 html {
@@ -52,12 +55,12 @@ h1, h2, h3, h4, .font-serif-display {
 }
 
 ::selection {
-  background-color: #f5d5d8;
-  color: #493238;
+  background-color: #e6ddf5;
+  color: #423454;
 }
 
 :focus-visible {
-  outline: 2px solid #944e59;
+  outline: 2px solid #6d5299;
   outline-offset: 2px;
 }
 

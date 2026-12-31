@@ -334,7 +334,7 @@ export default async function HomePage() {
                 },
               ].map((step) => (
                 <div key={step.num} className="flex gap-6 border-b border-cocoa/12 pb-7 last:border-b-0 last:pb-0">
-                  <span className="font-serif-display text-3xl text-rose shrink-0 leading-none pt-1">
+                  <span className="font-serif-display text-3xl text-gold-dark shrink-0 leading-none pt-1">
                     {step.num}
                   </span>
                   <div className="space-y-1.5">
@@ -383,7 +383,7 @@ export default async function HomePage() {
                 <StaggerItem key={t.id}>
                   <figure className="h-full bg-ivory border border-cocoa/10 p-6 sm:p-7 flex flex-col justify-between gap-5">
                     <div className="space-y-3">
-                      <div className="flex items-center gap-1 text-rose" aria-label={`${t.rating} out of 5 stars`}>
+                      <div className="flex items-center gap-1 text-gold-dark" aria-label={`${t.rating} out of 5 stars`}>
                         {Array.from({ length: t.rating }).map((_, idx) => (
                           <Star key={idx} className="w-3.5 h-3.5 fill-current" aria-hidden="true" />
                         ))}

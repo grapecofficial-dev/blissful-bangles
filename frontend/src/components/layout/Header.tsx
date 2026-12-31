@@ -40,14 +40,14 @@ export default function Header() {
     <header
       className={`sticky top-0 z-50 w-full transition-colors duration-300 ${
         scrolled
-          ? 'bg-ivory/95 border-b border-cocoa/12 shadow-[0_2px_18px_rgba(73,50,56,0.05)] backdrop-blur-[6px]'
-          : 'bg-ivory border-b border-cocoa/10'
+          ? 'bg-ivory/95 border-b border-gold/40 shadow-[0_2px_18px_rgba(66,52,84,0.06)] backdrop-blur-[6px]'
+          : 'bg-ivory border-b border-gold/30'
       }`}
     >
       {/* Subtle Top Announcement Strip (hidden on mobile) */}
       <div className="hidden sm:block bg-blush-light text-cocoa text-[12px] tracking-[0.06em] py-1.5 px-4 text-center border-b border-cocoa/8">
         <span>Delivery across India from Krishnagiri</span>
-        <span className="mx-2 text-rose" aria-hidden="true">·</span>
+        <span className="mx-2 text-gold-dark" aria-hidden="true">·</span>
         <Link href="/support" className="underline underline-offset-4 hover:text-rose-dark transition-colors">
           Custom Valaikappu Orders Open
         </Link>
@@ -60,7 +60,7 @@ export default function Header() {
           className="flex items-center gap-3 shrink-0 group focus-visible:rounded-full"
           aria-label="Blissful Bangles Home"
         >
-          <span className="relative w-11 h-11 rounded-full overflow-hidden border border-rose/40 shrink-0 transition-transform duration-500 group-hover:scale-[1.04]">
+          <span className="relative w-11 h-11 rounded-full overflow-hidden border border-gold/75 shrink-0 transition-transform duration-500 group-hover:scale-[1.04]">
             <Image
               src="/images/blissful-logo.webp"
               alt="Blissful Bangles Logo"

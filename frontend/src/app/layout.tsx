@@ -22,7 +22,7 @@ const dmSans = DM_Sans({
 });
 
 export const viewport: Viewport = {
-  themeColor: '#fff8f2',
+  themeColor: '#faf7ff',
   width: 'device-width',
   initialScale: 1,
 };

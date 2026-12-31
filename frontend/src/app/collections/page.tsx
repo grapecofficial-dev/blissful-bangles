@@ -66,24 +66,24 @@ export default async function CollectionsPage() {
       <section className="bg-ivory-soft border-y border-cocoa/10 py-16 lg:py-20">
         <div className="max-w-7xl mx-auto px-5 sm:px-8">
           <Reveal className="grid grid-cols-1 md:grid-cols-3 gap-10">
-            <div className="space-y-2.5 border-t border-rose/50 pt-5">
-              <Sparkles className="w-5 h-5 text-rose-dark" strokeWidth={1.5} aria-hidden="true" />
+            <div className="space-y-2.5 border-t border-gold/80 pt-5">
+              <Sparkles className="w-5 h-5 text-gold-dark" strokeWidth={1.5} aria-hidden="true" />
               <h2 className="font-serif-display text-2xl text-cocoa">Glass &amp; Rain Drop</h2>
               <p className="text-sm text-cocoa-muted leading-relaxed">
                 Classic lightweight feel and soft daylight shimmer across dozens of shades — ideal
                 for mixing, matching sarees, and festive layering.
               </p>
             </div>
-            <div className="space-y-2.5 border-t border-rose/50 pt-5">
-              <ShieldCheck className="w-5 h-5 text-rose-dark" strokeWidth={1.5} aria-hidden="true" />
+            <div className="space-y-2.5 border-t border-gold/80 pt-5">
+              <ShieldCheck className="w-5 h-5 text-gold-dark" strokeWidth={1.5} aria-hidden="true" />
               <h2 className="font-serif-display text-2xl text-cocoa">Heart &amp; Anti-Tarnish</h2>
               <p className="text-sm text-cocoa-muted leading-relaxed">
                 Crafted from 316L stainless steel with PVD rose gold and champagne finishes built
                 to resist sweat, humidity, and daily wear.
               </p>
             </div>
-            <div className="space-y-2.5 border-t border-rose/50 pt-5">
-              <Gift className="w-5 h-5 text-rose-dark" strokeWidth={1.5} aria-hidden="true" />
+            <div className="space-y-2.5 border-t border-gold/80 pt-5">
+              <Gift className="w-5 h-5 text-gold-dark" strokeWidth={1.5} aria-hidden="true" />
               <h2 className="font-serif-display text-2xl text-cocoa">Stone &amp; Valaikappu</h2>
               <p className="text-sm text-cocoa-muted leading-relaxed">
                 Statement zircon kadas and bespoke baby-shower stacks paired with ribbon-tied

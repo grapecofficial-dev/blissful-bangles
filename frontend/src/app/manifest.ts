@@ -10,8 +10,8 @@ export default function manifest(): MetadataRoute.Manifest {
       'Online bangles boutique in Krishnagiri offering glass bangles, stone bangles, rain drop bangles, heart bangles, anti-tarnish collections, and customized valaikappu bangles across India.',
     start_url: '/',
     display: 'standalone',
-    background_color: '#fff8f2',
-    theme_color: '#b76e79',
+    background_color: '#faf7ff',
+    theme_color: '#b8a4d9',
     icons: [
       {
         src: '/icon-512.png',

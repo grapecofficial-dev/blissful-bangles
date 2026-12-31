@@ -43,7 +43,7 @@ export function BangleArcDivider({ className = '' }: { className?: string }) {
   return (
     <div className={`flex items-center justify-center gap-3 ${className}`} aria-hidden="true">
       <motion.span
-        className="h-px w-12 bg-rose/50 origin-right"
+        className="h-px w-12 bg-gold/80 origin-right"
         initial={prefersReduced ? false : { scaleX: 0 }}
         whileInView={{ scaleX: 1 }}
         viewport={{ once: true }}
@@ -54,7 +54,7 @@ export function BangleArcDivider({ className = '' }: { className?: string }) {
         height="18"
         viewBox="0 0 24 24"
         fill="none"
-        className="text-rose"
+        className="text-gold-dark"
         initial={prefersReduced ? false : { rotate: -35, opacity: 0 }}
         whileInView={{ rotate: 0, opacity: 1 }}
         viewport={{ once: true }}
@@ -64,7 +64,7 @@ export function BangleArcDivider({ className = '' }: { className?: string }) {
         <circle cx="12" cy="12" r="5.5" stroke="currentColor" strokeWidth="0.9" strokeOpacity="0.55" />
       </motion.svg>
       <motion.span
-        className="h-px w-12 bg-rose/50 origin-left"
+        className="h-px w-12 bg-gold/80 origin-left"
         initial={prefersReduced ? false : { scaleX: 0 }}
         whileInView={{ scaleX: 1 }}
         viewport={{ once: true }}
