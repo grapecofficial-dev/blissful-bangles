@@ -1,0 +1,29 @@
+{
+  "name": "blissful-bangles-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Blissful Bangles — Online bangles boutique offering glass, stone, rain drop, heart, anti-tarnish, and customized valaikappu bangles across India.",
+  "scripts": {
+    "dev": "next dev --port 3000",
+    "build": "next build",
+    "build:cf": "node -e \"const { execSync } = require('child_process'); execSync('npx next build', { stdio: 'inherit', env: { ...process.env, NEXT_STATIC_EXPORT: '1', NEXT_PUBLIC_API_URL: process.env.NEXT_PUBLIC_API_URL ?? '', NEXT_PUBLIC_SITE_URL: process.env.NEXT_PUBLIC_SITE_URL || 'https://blissful-bangles.grapecofficial.workers.dev' } });\"",
+    "start": "next start --port 3000",
+    "typecheck": "tsc --noEmit",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "framer-motion": "^12.4.7",
+    "lucide-react": "^0.475.0",
+    "next": "^15.2.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.9",
+    "@types/node": "^22.13.4",
+    "@types/react": "^19.0.8",
+    "@types/react-dom": "^19.0.3",
+    "tailwindcss": "^4.0.9",
+    "typescript": "^5.8.2"
+  }
+}
